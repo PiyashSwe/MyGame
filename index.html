@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tetris</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<h1>TETRIS</h1>
+<div class="row">
+<div class="cv"><canvas id="board" width="240" height="480"></canvas><div id="ov"></div></div>
+<div class="side">
+<div class="box"><small>Score</small><b id="score">0</b></div>
+<div class="box"><small>Lines</small><b id="lines">0</b></div>
+<div class="box"><small>Level</small><b id="level">1</b></div>
+<div class="box"><small>Next</small><canvas id="next" width="80" height="80"></canvas></div>
+<button id="pause">⏸ Pause</button>
+</div>
+</div>
+<div class="pad">
+<button data-a="left">◀</button><button data-a="rot">⟳</button><button data-a="right">▶</button><button data-a="down">▼</button><button data-a="drop">⤓</button>
+</div>
+<div class="hint">Keyboard: ← → move, ↑ rotate, ↓ soft drop, Space hard drop, P pause, Enter restart</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
